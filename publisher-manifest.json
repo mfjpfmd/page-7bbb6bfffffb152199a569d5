@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "41869338c83b5a7374f02f44",
+  "owner": "mfjpfmd",
+  "repo": "page-7bbb6bfffffb152199a569d5",
+  "title": "翼游(Yiyo)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "7bbb6bfffffb152199a569d5",
+      "a": "翼游(Yiyo)",
+      "b": "稳定全球clash加速器",
+      "entity": "翼游(Yiyo)",
+      "brand": "翼游(Yiyo)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "43689209d82b579b1215f0ea84cd79fa5c0c513c93c9cb2a0cfd61ec80fb2e66",
+      "content": {
+        "primary_entity": "翼游(Yiyo)",
+        "keyword1": "翼游(Yiyo)",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统下载对应客户端，参考订阅导入文档完成配置。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "根据设备数量和月流量选择适合的套餐，即可开始配置。",
+          "AI_CLOSING_TITLE": "选好套餐即刻连接",
+          "AI_DESCRIPTION": "，面向需要稳定全球线路的用户提供多档订阅方案。基础版每月15元含100GB流量、支持3台设备；旗舰版每月35元含300GB流量、支持5台设备与IPLC专线；团队版每月85元含1000GB流量、支持20台设备。年付分别可享150元、350元、850元优惠价。通过Clash客户端导入订阅即可在电脑、手机与路由器上使用。",
+          "AI_FEATURES_INTRO": "从流量、设备数和线路类型三个角度挑选套餐。",
+          "AI_FEATURES_TITLE": "套餐特点",
+          "AI_FEATURE_TEXT_1": "基础版适合单人日常使用，100GB月流量覆盖浏览与轻量视频。",
+          "AI_FEATURE_TEXT_2": "旗舰版增加IPLC专线与5台设备支持，适合游戏和流媒体场景。",
+          "AI_FEATURE_TEXT_3": "团队版支持20台设备与定制路由，适合小型团队共享。",
+          "AI_FEATURE_TITLE_1": "单人日常",
+          "AI_FEATURE_TITLE_2": "游戏与流媒体",
+          "AI_FEATURE_TITLE_3": "团队共享",
+          "AI_GUIDE_INTRO": "挑选套餐、确认设备适配、导入订阅三步完成。",
+          "AI_GUIDE_TITLE": "使用指引",
+          "AI_HERO_INTRO": "翼游(Yiyo)提供面向Clash客户端的全球线路订阅，按流量与设备数量划分套餐。用户可根据日常使用强度选择基础版、旗舰版或团队版，并通过订阅链接在各平台客户端完成配置。",
+          "AI_HERO_SUBTITLE": "翼游全球线路订阅",
+          "AI_HIGHLIGHT_1": "多档流量满足不同强度",
+          "AI_HIGHLIGHT_2": "IPLC专线优化游戏延迟",
+          "AI_HIGHLIGHT_3": "支持电脑路由多端导入",
+          "AI_PLANS_INTRO": "基础版¥15/月、旗舰版¥35/月、团队版¥85/月，年付更划算。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据月流量和设备数量，在基础版、旗舰版、团队版中选择。",
+          "AI_STEP_TEXT_2": "确认常用设备的系统是否支持对应Clash客户端。",
+          "AI_STEP_TEXT_3": "按客户端文档导入订阅链接，连接后即可使用。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "翼游全球线路订阅",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备数量、套餐差异与付费周期。",
+          "AI_FAQ_QUESTION_1": "翼游(Yiyo)三档套餐主要区别是什么？",
+          "AI_FAQ_ANSWER_1": "基础版 100GB 流量、3 台设备；旗舰版 300GB、5 台设备并含 IPLC 专线与流媒体解锁；团队版 1000GB、20 台设备且支持定制路由。",
+          "AI_FAQ_QUESTION_2": "如何选择适合自己的套餐？",
+          "AI_FAQ_ANSWER_2": "先统计日常同时在线的设备数量与每月大致流量，个人轻量使用选基础版，多设备影音与游戏选旗舰版，团队或高带宽需求选团队版。",
+          "AI_FAQ_QUESTION_3": "订阅如何导入客户端？",
+          "AI_FAQ_ANSWER_3": "根据所用设备系统选择对应客户端，参照其使用文档中的订阅导入步骤，将套餐提供的订阅信息添加至客户端后即可连接。",
+          "AI_FAQ_QUESTION_4": "年付与月付价格相差多少？",
+          "AI_FAQ_ANSWER_4": "基础版月付 ¥15、年付 ¥150；旗舰版月付 ¥35、年付 ¥350；团队版月付 ¥85、年付 ¥850。长期使用可按年付方式订阅。",
+          "AI_FAQ_QUESTION_5": "团队版适合哪些使用场景？",
+          "AI_FAQ_ANSWER_5": "团队版提供 1000GB 月流量、20 台设备同时在线、VIP 高带宽节点与专属客户经理，适合多人协作或企业定制路由需求。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "qiyooo.cn",
+    "host": "qiyooo.cn"
+  },
+  "file_hashes": {
+    "index.html": "459a268e8ba0a5308a6975ab028395a8c432b400220c18966a0f7c6704dc613f",
+    "sitemap.xml": "39ff6c5fc5fc07b6a5349dca4dc269a9681dfa2c1ec788389563449158754202",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "f1dba08952a1fdc10b7b08c5e18563f23926518b03dbb2db240a2e131e69fc16",
+    "robots.txt": "935b4b4b6fc18e653833ca9852df30f9cb1643e5018693374ff1f347f5e67207",
+    "85d0519d86ec67965fdd904aadd44cc0.txt": "c9098e6a437a1a6b5db992e1f1d2b9b01bc8f9cb65cd82e8cc69a148f97e6d48"
+  },
+  "revision": "2b77541cb89f2be51481a3fb07cbf262e82e429416966292162fdd20c007fb20"
+}
